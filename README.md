@@ -100,12 +100,20 @@ I’ve summarized my professional experience, skills, and accomplishments in my 
   </tr>
 </table>
 
-
-
 <div align="left">
-<img height="200px" alt="Denys's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=LysenkoDenys&show_icons=true&theme=transparent"/>
-<img height="200px" alt="Top langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LysenkoDenys&layout=compact&&langs_count=8"/>
+  <img
+    height="200px"
+    alt="Denys's GitHub stats"
+    src="https://github-stats-extended.vercel.app/api?username=LysenkoDenys&show_icons=true&theme=transparent"
+  />
+
+  <img
+    height="200px"
+    alt="Top languages"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=LysenkoDenys&layout=compact&langs_count=8&theme=transparent"
+  />
 </div>
+
 
 ### 🚀 Let’s Build the Web Together!
 Thank you for visiting my profile. Don't forget to check out my repositories and give them a ⭐ if you find them helpful! 😊
