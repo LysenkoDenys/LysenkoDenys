@@ -114,6 +114,12 @@ I’ve summarized my professional experience, skills, and accomplishments in my 
   />
 </div>
 
+## 🌍 Languages
+
+- Ukrainian — Native
+- English — B1
+- Czech — A2
+
 
 ### 🚀 Let’s Build the Web Together!
 Thank you for visiting my profile. Don't forget to check out my repositories and give them a ⭐ if you find them helpful! 😊
