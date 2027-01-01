@@ -38,7 +38,7 @@ I’ve summarized my professional experience, skills, and accomplishments in my 
       <br>CSS
     </td>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" width="55" height="55" alt="JavaScript" />
+      <img src="https://skillicons.dev/icons?i=js" width="45" height="45" alt="JavaScript" />
       <br>JavaScript
     </td>
   </tr>
