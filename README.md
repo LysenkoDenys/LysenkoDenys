@@ -62,11 +62,11 @@ I’ve summarized my professional experience, skills, and accomplishments in my 
       <br>PHP
     </td>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/react-icon.svg" width="55" height="55" alt="React.js" />
+      <img src="https://skillicons.dev/icons?i=react" width="45" height="45" alt="React.js" />
       <br>React.js
     </td>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/redux-icon.svg" width="55" height="55" alt="Redux" />
+      <img src="https://skillicons.dev/icons?i=redux" width="45" height="45" alt="Redux" />
       <br>Redux
     </td>
   </tr>
