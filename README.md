@@ -114,12 +114,11 @@ I’ve summarized my professional experience, skills, and accomplishments in my 
   />
 </div>
 
-## 🌍 Languages
-
-- Ukrainian — Native
-- English — B1
-- Czech — A2
-
+<p>
+  <img src="https://flagcdn.com/w40/ua.png" width="32" alt="Ukraine">&nbsp;&nbsp;
+  <img src="https://flagcdn.com/w40/gb.png" width="32" alt="United Kingdom">&nbsp;&nbsp;
+  <img src="https://flagcdn.com/w40/cz.png" width="32" alt="Czechia">
+</p>
 
 ### 🚀 Let’s Build the Web Together!
 Thank you for visiting my profile. Don't forget to check out my repositories and give them a ⭐ if you find them helpful! 😊
